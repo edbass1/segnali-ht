@@ -145,6 +145,16 @@
    "t": 1795891524,
    "r": "prematch favorita 1,80 sopra 1,45",
    "strategy": "lay_sfav"
+  },
+  "5887681:favht": {
+   "t": 1795892246,
+   "r": "non è 0-0",
+   "strategy": "favht"
+  },
+  "5887681:lay_sfav": {
+   "t": 1795892246,
+   "r": "prematch favorita 2,50 sopra 1,45",
+   "strategy": "lay_sfav"
   }
  },
  "prematch": {
@@ -1590,6 +1600,15 @@
    "home_name": "Botafogo",
    "away_name": "Bahia",
    "league_id": 268
+  },
+  "5887681": {
+   "home": 2.75,
+   "draw": 3.2,
+   "away": 2.5,
+   "source": "betexplorer:bet365.us",
+   "ts": 1795892246,
+   "event_id": "pf4GzxeC",
+   "league_id": 61
   }
  },
  "odds_check": {},
@@ -1626,12 +1645,12 @@
   "LOW_QUOTA_ACTION": "alert",
   "ODDS_RECHECK_MIN": 10
  },
- "live_count": 46,
- "candidates_last": 2,
- "last_scan": "2026-11-28 19:53",
- "requests_last": 4,
- "last_write": "2026-11-28 19:53",
- "last_write_ts": 1795892001,
+ "live_count": 38,
+ "candidates_last": 3,
+ "last_scan": "2026-11-28 19:57",
+ "requests_last": 8,
+ "last_write": "2026-11-28 19:57",
+ "last_write_ts": 1795892246,
  "odds_api": {
   "remaining": "479",
   "used": "21",
