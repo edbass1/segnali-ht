@@ -1672,6 +1672,11 @@
    "ts": 1795893690,
    "event_id": "zkbEH2Fc",
    "league_id": 86
+  },
+  "5846029": {
+   "unavailable": true,
+   "ts": 1795893925,
+   "source": "none"
   }
  },
  "odds_check": {},
@@ -1708,12 +1713,12 @@
   "LOW_QUOTA_ACTION": "alert",
   "ODDS_RECHECK_MIN": 10
  },
- "live_count": 42,
- "candidates_last": 2,
- "last_scan": "2026-11-28 20:21",
- "requests_last": 10,
- "last_write": "2026-11-28 20:21",
- "last_write_ts": 1795893690,
+ "live_count": 35,
+ "candidates_last": 1,
+ "last_scan": "2026-11-28 20:25",
+ "requests_last": 6,
+ "last_write": "2026-11-28 20:25",
+ "last_write_ts": 1795893925,
  "odds_api": {
   "remaining": "479",
   "used": "21",
