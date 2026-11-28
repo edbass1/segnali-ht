@@ -1627,11 +1627,11 @@
   "ODDS_RECHECK_MIN": 10
  },
  "live_count": 51,
- "candidates_last": 3,
- "last_scan": "2026-11-28 19:45",
- "requests_last": 10,
- "last_write": "2026-11-28 19:45",
- "last_write_ts": 1795891525,
+ "candidates_last": 2,
+ "last_scan": "2026-11-28 19:49",
+ "requests_last": 4,
+ "last_write": "2026-11-28 19:49",
+ "last_write_ts": 1795891761,
  "odds_api": {
   "remaining": "479",
   "used": "21",
