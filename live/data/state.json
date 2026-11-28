@@ -165,6 +165,21 @@
    "t": 1795893444,
    "r": "prematch favorita 1,76 sopra 1,45",
    "strategy": "lay_sfav"
+  },
+  "5846029:favht": {
+   "t": 1795893686,
+   "r": "non è 0-0",
+   "strategy": "favht"
+  },
+  "5967176:favht": {
+   "t": 1795893690,
+   "r": "non è 0-0",
+   "strategy": "favht"
+  },
+  "5967176:lay_sfav": {
+   "t": 1795893690,
+   "r": "prematch favorita 1,86 sopra 1,45",
+   "strategy": "lay_sfav"
   }
  },
  "prematch": {
@@ -1648,6 +1663,15 @@
    "ts": 1795893444,
    "event_id": "t02aqKdc",
    "league_id": 135
+  },
+  "5967176": {
+   "home": 1.86,
+   "draw": 3.5,
+   "away": 3.8,
+   "source": "betexplorer:bet365.us",
+   "ts": 1795893690,
+   "event_id": "zkbEH2Fc",
+   "league_id": 86
   }
  },
  "odds_check": {},
@@ -1685,11 +1709,11 @@
   "ODDS_RECHECK_MIN": 10
  },
  "live_count": 42,
- "candidates_last": 1,
- "last_scan": "2026-11-28 20:17",
- "requests_last": 6,
- "last_write": "2026-11-28 20:17",
- "last_write_ts": 1795893444,
+ "candidates_last": 2,
+ "last_scan": "2026-11-28 20:21",
+ "requests_last": 10,
+ "last_write": "2026-11-28 20:21",
+ "last_write_ts": 1795893690,
  "odds_api": {
   "remaining": "479",
   "used": "21",
