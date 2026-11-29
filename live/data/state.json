@@ -1710,12 +1710,12 @@
   "LOW_QUOTA_ACTION": "alert",
   "ODDS_RECHECK_MIN": 10
  },
- "live_count": 14,
- "candidates_last": 1,
- "last_scan": "2026-11-29 01:50",
- "requests_last": 3,
- "last_write": "2026-11-29 01:50",
- "last_write_ts": 1795913406,
+ "live_count": 12,
+ "candidates_last": 0,
+ "last_scan": "2026-11-29 01:54",
+ "requests_last": 2,
+ "last_write": "2026-11-29 01:54",
+ "last_write_ts": 1795913646,
  "odds_api": {
   "remaining": "479",
   "used": "21",
