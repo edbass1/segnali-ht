@@ -210,6 +210,11 @@
    "t": 1795936061,
    "r": "prematch 1,76 fuori range 1,25-1,60",
    "strategy": "favht"
+  },
+  "5803681:lay_sfav": {
+   "t": 1795936531,
+   "r": "prematch favorita 1,76 sopra 1,45",
+   "strategy": "lay_sfav"
   }
  },
  "prematch": {
@@ -1906,11 +1911,11 @@
   "ODDS_RECHECK_MIN": 10
  },
  "live_count": 5,
- "candidates_last": 0,
- "last_scan": "2026-11-29 08:11",
- "requests_last": 8,
- "last_write": "2026-11-29 08:11",
- "last_write_ts": 1795936295,
+ "candidates_last": 1,
+ "last_scan": "2026-11-29 08:15",
+ "requests_last": 2,
+ "last_write": "2026-11-29 08:15",
+ "last_write_ts": 1795936531,
  "odds_api": {
   "remaining": "479",
   "used": "21",
