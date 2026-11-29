@@ -245,6 +245,36 @@
    "t": 1795968747,
    "r": "non è 0-0",
    "strategy": "favht"
+  },
+  "5905996:favht": {
+   "t": 1795969210,
+   "r": "non è 0-0",
+   "strategy": "favht"
+  },
+  "5905996:lay_sfav": {
+   "t": 1795969210,
+   "r": "prematch favorita 1,66 sopra 1,45",
+   "strategy": "lay_sfav"
+  },
+  "5943307:favht": {
+   "t": 1795969218,
+   "r": "prematch 2,25 fuori range 1,25-1,60",
+   "strategy": "favht"
+  },
+  "5804307:favht": {
+   "t": 1795969221,
+   "r": "non è 0-0",
+   "strategy": "favht"
+  },
+  "5804307:lay_sfav": {
+   "t": 1795969221,
+   "r": "prematch favorita 2,25 sopra 1,45",
+   "strategy": "lay_sfav"
+  },
+  "5804308:favht": {
+   "t": 1795969224,
+   "r": "prematch 2,05 fuori range 1,25-1,60",
+   "strategy": "favht"
   }
  },
  "prematch": {
@@ -2254,6 +2284,142 @@
    "home_name": "Como",
    "away_name": "Juventus",
    "league_id": 55
+  },
+  "5803005": {
+   "home": 2.2,
+   "draw": 3.6,
+   "away": 3.0,
+   "source": "fotmob:Bet365_UK affiliate",
+   "ts": 1795969198,
+   "home_name": "Lyon",
+   "away_name": "Monaco",
+   "league_id": 53
+  },
+  "5868149": {
+   "home": 2.05,
+   "draw": 3.5,
+   "away": 3.3,
+   "source": "fotmob:Paddy Power_UK",
+   "ts": 1795969199,
+   "home_name": "Real Sociedad",
+   "away_name": "Sevilla",
+   "league_id": 87
+  },
+  "5868559": {
+   "home": 1.53,
+   "draw": 3.8,
+   "away": 5.5,
+   "source": "fotmob:Betfair UK Sportsbook_UK",
+   "ts": 1795969200,
+   "home_name": "Almería",
+   "away_name": "Sporting Gijón",
+   "league_id": 140
+  },
+  "1000024633": {
+   "home": 1.46,
+   "draw": 3.9,
+   "away": 7.0,
+   "source": "fotmob:Bet365_UK affiliate",
+   "ts": 1795969201,
+   "home_name": "Rosario Central",
+   "away_name": "Barracas Central",
+   "league_id": 112
+  },
+  "5887687": {
+   "home": 1.91,
+   "draw": 3.4,
+   "away": 4.33,
+   "source": "fotmob:Betfair UK Sportsbook_UK",
+   "ts": 1795969201,
+   "home_name": "FC Porto",
+   "away_name": "Sporting CP",
+   "league_id": 61
+  },
+  "1000013283": {
+   "home": 4.0,
+   "draw": 3.5,
+   "away": 1.79,
+   "source": "fotmob:Bet365_UK affiliate",
+   "ts": 1795969202,
+   "home_name": "Deportes Concepción",
+   "away_name": "Universidad de Chile",
+   "league_id": 273
+  },
+  "1000013277": {
+   "home": 1.42,
+   "draw": 4.33,
+   "away": 6.0,
+   "source": "fotmob:Bet365_UK affiliate",
+   "ts": 1795969203,
+   "home_name": "Universidad Católica",
+   "away_name": "Huachipato",
+   "league_id": 273
+  },
+  "5103727": {
+   "home": 1.6,
+   "draw": 3.75,
+   "away": 5.35,
+   "source": "fotmob:Betfred_United Kingdom",
+   "ts": 1795969204,
+   "home_name": "Corinthians",
+   "away_name": "Grêmio",
+   "league_id": 268
+  },
+  "5103730": {
+   "home": 1.81,
+   "draw": 3.7,
+   "away": 4.1,
+   "source": "fotmob:Bet365_UK CPM",
+   "ts": 1795969205,
+   "home_name": "Internacional",
+   "away_name": "RB Bragantino",
+   "league_id": 268
+  },
+  "5103728": {
+   "home": 1.86,
+   "draw": 3.3,
+   "away": 4.33,
+   "source": "fotmob:Bet365_UK affiliate",
+   "ts": 1795969206,
+   "home_name": "Mirassol",
+   "away_name": "Athletico Paranaense",
+   "league_id": 268
+  },
+  "5905996": {
+   "home": 1.66,
+   "draw": 3.95,
+   "away": 4.2,
+   "source": "betexplorer:stake.com",
+   "ts": 1795969210,
+   "event_id": "4KvNGAeE",
+   "league_id": 208
+  },
+  "5943307": {
+   "home": 2.25,
+   "draw": 3.1,
+   "away": 3.3,
+   "source": "betexplorer:bet365.us",
+   "ts": 1795969218,
+   "event_id": "ED07sbR9",
+   "league_id": 135
+  },
+  "5804307": {
+   "home": 2.25,
+   "draw": 3.8,
+   "away": 2.65,
+   "source": "betexplorer:bet365.us",
+   "ts": 1795969221,
+   "event_id": "OpHbYkHN",
+   "league_id": 69
+  },
+  "5804308": {
+   "home": 3.0,
+   "draw": 4.0,
+   "away": 2.05,
+   "source": "betexplorer:bet365.us",
+   "ts": 1795969224,
+   "event_id": "fT7USTvo",
+   "league_id": 69
   }
  },
  "odds_check": {},
@@ -2290,12 +2456,12 @@
   "LOW_QUOTA_ACTION": "alert",
   "ODDS_RECHECK_MIN": 10
  },
- "live_count": 63,
- "candidates_last": 3,
- "last_scan": "2026-11-29 17:16",
- "requests_last": 16,
- "last_write": "2026-11-29 17:16",
- "last_write_ts": 1795968969,
+ "live_count": 64,
+ "candidates_last": 7,
+ "last_scan": "2026-11-29 17:20",
+ "requests_last": 30,
+ "last_write": "2026-11-29 17:20",
+ "last_write_ts": 1795969225,
  "odds_api": {
   "remaining": "479",
   "used": "21",
