@@ -2430,6 +2430,16 @@
    "ts": 1795969224,
    "event_id": "fT7USTvo",
    "league_id": 69
+  },
+  "5103729": {
+   "home": 2.25,
+   "draw": 3.2,
+   "away": 2.7,
+   "source": "fotmob:Sky Bet_UK",
+   "ts": 1795969918,
+   "home_name": "Atlético-MG",
+   "away_name": "Vasco da Gama",
+   "league_id": 268
   }
  },
  "odds_check": {},
@@ -2466,12 +2476,12 @@
   "LOW_QUOTA_ACTION": "alert",
   "ODDS_RECHECK_MIN": 10
  },
- "live_count": 60,
- "candidates_last": 4,
- "last_scan": "2026-11-29 17:28",
- "requests_last": 5,
- "last_write": "2026-11-29 17:28",
- "last_write_ts": 1795969680,
+ "live_count": 70,
+ "candidates_last": 2,
+ "last_scan": "2026-11-29 17:31",
+ "requests_last": 4,
+ "last_write": "2026-11-29 17:31",
+ "last_write_ts": 1795969919,
  "odds_api": {
   "remaining": "479",
   "used": "21",
