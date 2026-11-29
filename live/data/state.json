@@ -195,19 +195,24 @@
    "t": 1795913406,
    "r": "prematch favorita 2,00 sopra 1,45",
    "strategy": "lay_sfav"
+  },
+  "5803677:favht": {
+   "t": 1795936061,
+   "r": "non è 0-0",
+   "strategy": "favht"
+  },
+  "5803677:lay_sfav": {
+   "t": 1795936061,
+   "r": "prematch favorita 1,91 sopra 1,45",
+   "strategy": "lay_sfav"
+  },
+  "5803681:favht": {
+   "t": 1795936061,
+   "r": "prematch 1,76 fuori range 1,25-1,60",
+   "strategy": "favht"
   }
  },
  "prematch": {
-  "1000022853": {
-   "home": 2.1,
-   "draw": 3.4,
-   "away": 3.4,
-   "source": "fotmob:Bet365_UK affiliate",
-   "ts": 1795660145,
-   "home_name": "Monterrey",
-   "away_name": "CF América",
-   "league_id": 230
-  },
   "5103726": {
    "home": 1.33,
    "draw": 4.75,
@@ -1674,6 +1679,126 @@
    "home_name": "Nagoya Grampus",
    "away_name": "Avispa Fukuoka",
    "league_id": 223
+  },
+  "6503843": {
+   "home": 2.45,
+   "draw": 3.0,
+   "away": 2.9,
+   "source": "fotmob:Betfair UK Sportsbook_UK",
+   "ts": 1795936053,
+   "home_name": "Incheon United",
+   "away_name": "Gangwon FC",
+   "league_id": 9080
+  },
+  "5847245": {
+   "home": 1.93,
+   "draw": 3.96,
+   "away": 4.1,
+   "source": "fotmob:1xBet_Spain",
+   "ts": 1795936054,
+   "home_name": "FC Orenburg",
+   "away_name": "Rodina",
+   "league_id": 63
+  },
+  "5904817": {
+   "home": 1.91,
+   "draw": 3.3,
+   "away": 3.75,
+   "source": "fotmob:Paddy Power_UK",
+   "ts": 1795936055,
+   "home_name": "Çorum FK",
+   "away_name": "Kocaelispor",
+   "league_id": 71
+  },
+  "5781821": {
+   "home": 2.6,
+   "draw": 3.65,
+   "away": 2.4,
+   "source": "fotmob:Betfred_United Kingdom",
+   "ts": 1795936055,
+   "home_name": "ADO Den Haag",
+   "away_name": "FC Utrecht",
+   "league_id": 57
+  },
+  "5749768": {
+   "home": 3.3,
+   "draw": 3.4,
+   "away": 2.2,
+   "source": "fotmob:Betfair UK Sportsbook_UK",
+   "ts": 1795936056,
+   "home_name": "Udinese",
+   "away_name": "Fiorentina",
+   "league_id": 55
+  },
+  "5795528": {
+   "home": 4.6,
+   "draw": 3.9,
+   "away": 1.73,
+   "source": "fotmob:Betfair UK Sportsbook_UK",
+   "ts": 1795936056,
+   "home_name": "Everton",
+   "away_name": "Liverpool",
+   "league_id": 47
+  },
+  "5836966": {
+   "home": 2.01,
+   "draw": 3.6,
+   "away": 3.3,
+   "source": "fotmob:Bet365_UK affiliate",
+   "ts": 1795936057,
+   "home_name": "Swansea City",
+   "away_name": "Cardiff City",
+   "league_id": 48
+  },
+  "5847242": {
+   "home": 3.1,
+   "draw": 3.43,
+   "away": 2.49,
+   "source": "fotmob:1xBet_Spain",
+   "ts": 1795936058,
+   "home_name": "FC Rostov",
+   "away_name": "FC Krasnodar",
+   "league_id": 63
+  },
+  "5881736": {
+   "home": 3.6,
+   "draw": 3.9,
+   "away": 1.8,
+   "source": "fotmob:Bet365_UK affiliate",
+   "ts": 1795936059,
+   "home_name": "Eintracht Braunschweig",
+   "away_name": "Wolfsburg",
+   "league_id": 146
+  },
+  "5881737": {
+   "home": 3.1,
+   "draw": 3.3,
+   "away": 2.1,
+   "source": "fotmob:Paddy Power_UK",
+   "ts": 1795936059,
+   "home_name": "Greuther Fürth",
+   "away_name": "Arminia Bielefeld",
+   "league_id": 146
+  },
+  "5881741": {
+   "home": 1.47,
+   "draw": 4.75,
+   "away": 5.0,
+   "source": "fotmob:Betfair UK Sportsbook_UK",
+   "ts": 1795936060,
+   "home_name": "Magdeburg",
+   "away_name": "Energie Cottbus",
+   "league_id": 146
+  },
+  "5905995": {
+   "home": 1.5,
+   "draw": 3.8,
+   "away": 5.5,
+   "source": "fotmob:Paddy Power_UK",
+   "ts": 1795936060,
+   "home_name": "Viktoria Köln 1904",
+   "away_name": "Fortuna Köln",
+   "league_id": 208
   }
  },
  "odds_check": {},
@@ -1710,12 +1835,12 @@
   "LOW_QUOTA_ACTION": "alert",
   "ODDS_RECHECK_MIN": 10
  },
- "live_count": 12,
- "candidates_last": 0,
- "last_scan": "2026-11-29 01:54",
- "requests_last": 2,
- "last_write": "2026-11-29 01:54",
- "last_write_ts": 1795913646,
+ "live_count": 5,
+ "candidates_last": 2,
+ "last_scan": "2026-11-29 08:07",
+ "requests_last": 17,
+ "last_write": "2026-11-29 08:07",
+ "last_write_ts": 1795936061,
  "odds_api": {
   "remaining": "479",
   "used": "21",
