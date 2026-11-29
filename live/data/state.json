@@ -1701,11 +1701,11 @@
   "ODDS_RECHECK_MIN": 10
  },
  "live_count": 13,
- "candidates_last": 1,
- "last_scan": "2026-11-29 01:22",
- "requests_last": 3,
- "last_write": "2026-11-29 01:22",
- "last_write_ts": 1795911727,
+ "candidates_last": 0,
+ "last_scan": "2026-11-29 01:26",
+ "requests_last": 2,
+ "last_write": "2026-11-29 01:26",
+ "last_write_ts": 1795911966,
  "odds_api": {
   "remaining": "479",
   "used": "21",
