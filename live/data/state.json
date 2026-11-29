@@ -1962,10 +1962,10 @@
  },
  "live_count": 6,
  "candidates_last": 0,
- "last_scan": "2026-11-29 08:35",
+ "last_scan": "2026-11-29 08:39",
  "requests_last": 1,
- "last_write": "2026-11-29 08:35",
- "last_write_ts": 1795937731,
+ "last_write": "2026-11-29 08:39",
+ "last_write_ts": 1795937971,
  "odds_api": {
   "remaining": "479",
   "used": "21",
