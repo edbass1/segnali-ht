@@ -1799,6 +1799,76 @@
    "home_name": "Viktoria Köln 1904",
    "away_name": "Fortuna Köln",
    "league_id": 208
+  },
+  "5811825": {
+   "home": 2.3,
+   "draw": 3.5,
+   "away": 2.63,
+   "source": "fotmob:Betfair UK Sportsbook_UK",
+   "ts": 1795936292,
+   "home_name": "St.Truiden",
+   "away_name": "Genk",
+   "league_id": 40
+  },
+  "5868150": {
+   "home": 2.2,
+   "draw": 3.2,
+   "away": 3.5,
+   "source": "fotmob:Bet365_UK affiliate",
+   "ts": 1795936293,
+   "home_name": "Valencia",
+   "away_name": "Osasuna",
+   "league_id": 87
+  },
+  "5804305": {
+   "home": 2.5,
+   "draw": 3.75,
+   "away": 2.45,
+   "source": "fotmob:Bet365_UK CPM",
+   "ts": 1795936293,
+   "home_name": "Luzern",
+   "away_name": "Lugano",
+   "league_id": 69
+  },
+  "5739558": {
+   "home": 3.6,
+   "draw": 3.8,
+   "away": 1.86,
+   "source": "fotmob:Bet365_UK affiliate",
+   "ts": 1795936294,
+   "home_name": "Lyngby",
+   "away_name": "Viborg",
+   "league_id": 46
+  },
+  "5739557": {
+   "home": 2.1,
+   "draw": 3.5,
+   "away": 3.1,
+   "source": "fotmob:Ladbrokes_UK",
+   "ts": 1795936294,
+   "home_name": "Randers FC",
+   "away_name": "AC Horsens",
+   "league_id": 46
+  },
+  "5868563": {
+   "home": 1.5,
+   "draw": 4.1,
+   "away": 5.0,
+   "source": "fotmob:Betfair UK Sportsbook_UK",
+   "ts": 1795936295,
+   "home_name": "Granada",
+   "away_name": "AD Ceuta FC",
+   "league_id": 140
+  },
+  "5904813": {
+   "home": 7.0,
+   "draw": 5.0,
+   "away": 1.36,
+   "source": "fotmob:Betfair UK Sportsbook_UK",
+   "ts": 1795936295,
+   "home_name": "Eyüpspor",
+   "away_name": "Başakşehir",
+   "league_id": 71
   }
  },
  "odds_check": {},
@@ -1836,11 +1906,11 @@
   "ODDS_RECHECK_MIN": 10
  },
  "live_count": 5,
- "candidates_last": 2,
- "last_scan": "2026-11-29 08:07",
- "requests_last": 17,
- "last_write": "2026-11-29 08:07",
- "last_write_ts": 1795936061,
+ "candidates_last": 0,
+ "last_scan": "2026-11-29 08:11",
+ "requests_last": 8,
+ "last_write": "2026-11-29 08:11",
+ "last_write_ts": 1795936295,
  "odds_api": {
   "remaining": "479",
   "used": "21",
