@@ -280,6 +280,11 @@
    "t": 1795969439,
    "r": "prematch favorita 1,96 sopra 1,45",
    "strategy": "lay_sfav"
+  },
+  "5811818:lay_sfav": {
+   "t": 1795969678,
+   "r": "prematch favorita 1,65 sopra 1,45",
+   "strategy": "lay_sfav"
   }
  },
  "prematch": {
@@ -2461,12 +2466,12 @@
   "LOW_QUOTA_ACTION": "alert",
   "ODDS_RECHECK_MIN": 10
  },
- "live_count": 63,
+ "live_count": 60,
  "candidates_last": 4,
- "last_scan": "2026-11-29 17:24",
+ "last_scan": "2026-11-29 17:28",
  "requests_last": 5,
- "last_write": "2026-11-29 17:24",
- "last_write_ts": 1795969441,
+ "last_write": "2026-11-29 17:28",
+ "last_write_ts": 1795969680,
  "odds_api": {
   "remaining": "479",
   "used": "21",
