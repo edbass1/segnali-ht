@@ -285,6 +285,16 @@
    "t": 1795969678,
    "r": "prematch favorita 1,65 sopra 1,45",
    "strategy": "lay_sfav"
+  },
+  "5781813:favht": {
+   "t": 1795970164,
+   "r": "non è 0-0",
+   "strategy": "favht"
+  },
+  "5781813:lay_sfav": {
+   "t": 1795970164,
+   "r": "prematch favorita 1,55 sopra 1,45",
+   "strategy": "lay_sfav"
   }
  },
  "prematch": {
@@ -2440,6 +2450,15 @@
    "home_name": "Atlético-MG",
    "away_name": "Vasco da Gama",
    "league_id": 268
+  },
+  "5781813": {
+   "home": 5.5,
+   "draw": 4.33,
+   "away": 1.55,
+   "source": "betexplorer:bet365.us",
+   "ts": 1795970164,
+   "event_id": "0zQYtjXa",
+   "league_id": 57
   }
  },
  "odds_check": {},
@@ -2476,12 +2495,12 @@
   "LOW_QUOTA_ACTION": "alert",
   "ODDS_RECHECK_MIN": 10
  },
- "live_count": 70,
+ "live_count": 73,
  "candidates_last": 2,
- "last_scan": "2026-11-29 17:31",
- "requests_last": 4,
- "last_write": "2026-11-29 17:31",
- "last_write_ts": 1795969919,
+ "last_scan": "2026-11-29 17:36",
+ "requests_last": 9,
+ "last_write": "2026-11-29 17:36",
+ "last_write_ts": 1795970164,
  "odds_api": {
   "remaining": "479",
   "used": "21",
