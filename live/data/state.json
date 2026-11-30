@@ -303,86 +303,6 @@
   }
  },
  "prematch": {
-  "5804054": {
-   "home": 1.75,
-   "draw": 3.9,
-   "away": 3.75,
-   "source": "fotmob:Bet365_UK CPM",
-   "ts": 1795780104,
-   "home_name": "Raków Częstochowa",
-   "away_name": "Piast Gliwice",
-   "league_id": 196
-  },
-  "5904814": {
-   "home": 2.65,
-   "draw": 3.0,
-   "away": 2.65,
-   "source": "fotmob:Bet365_UK affiliate",
-   "ts": 1795780105,
-   "home_name": "Alanyaspor",
-   "away_name": "Konyaspor",
-   "league_id": 71
-  },
-  "5904815": {
-   "home": 1.95,
-   "draw": 3.7,
-   "away": 3.45,
-   "source": "fotmob:Ladbrokes_UK",
-   "ts": 1795780105,
-   "home_name": "Rizespor",
-   "away_name": "Kasımpaşa",
-   "league_id": 71
-  },
-  "5881735": {
-   "home": 1.62,
-   "draw": 3.8,
-   "away": 4.75,
-   "source": "fotmob:Bet365_UK CPM",
-   "ts": 1795780107,
-   "home_name": "Bochum",
-   "away_name": "Darmstadt",
-   "league_id": 146
-  },
-  "5881738": {
-   "home": 2.1,
-   "draw": 3.9,
-   "away": 2.88,
-   "source": "fotmob:Bet365_UK affiliate",
-   "ts": 1795780108,
-   "home_name": "FC Heidenheim",
-   "away_name": "1. FC Nürnberg",
-   "league_id": 146
-  },
-  "5905989": {
-   "home": 1.27,
-   "draw": 5.0,
-   "away": 8.5,
-   "source": "fotmob:Bet365_UK affiliate",
-   "ts": 1795780825,
-   "home_name": "Hansa Rostock",
-   "away_name": "TSV Havelse",
-   "league_id": 208
-  },
-  "5739555": {
-   "home": 4.4,
-   "draw": 4.0,
-   "away": 1.67,
-   "source": "fotmob:Betfair UK Sportsbook_UK",
-   "ts": 1795780826,
-   "home_name": "Sønderjyske",
-   "away_name": "Brøndby IF",
-   "league_id": 46
-  },
-  "5846031": {
-   "home": 3.35,
-   "draw": 3.25,
-   "away": 2.15,
-   "source": "fotmob:Ladbrokes_UK",
-   "ts": 1795782742,
-   "home_name": "Grazer AK",
-   "away_name": "Altach",
-   "league_id": 38
-  },
   "5103724": {
    "home": 1.87,
    "draw": 3.3,
@@ -2510,6 +2430,126 @@
    "ts": 1796010650,
    "event_id": "KOlVPC0c",
    "league_id": 230
+  },
+  "5904816": {
+   "home": 3.3,
+   "draw": 3.6,
+   "away": 1.87,
+   "source": "fotmob:Paddy Power_UK",
+   "ts": 1796049014,
+   "home_name": "Göztepe",
+   "away_name": "Trabzonspor",
+   "league_id": 71
+  },
+  "5847241": {
+   "home": 6.46,
+   "draw": 4.31,
+   "away": 1.59,
+   "source": "fotmob:1xBet_Spain",
+   "ts": 1796049015,
+   "home_name": "Fakel",
+   "away_name": "Spartak Moscow",
+   "league_id": 63
+  },
+  "5749765": {
+   "home": 4.0,
+   "draw": 3.9,
+   "away": 1.83,
+   "source": "fotmob:Bet365_UK affiliate",
+   "ts": 1796049016,
+   "home_name": "Lecce",
+   "away_name": "Atalanta",
+   "league_id": 55
+  },
+  "5804051": {
+   "home": 2.15,
+   "draw": 3.25,
+   "away": 2.9,
+   "source": "fotmob:Sky Bet_UK",
+   "ts": 1796049017,
+   "home_name": "Korona Kielce",
+   "away_name": "Cracovia",
+   "league_id": 196
+  },
+  "5105064": {
+   "home": 1.67,
+   "draw": 4.0,
+   "away": 4.0,
+   "source": "fotmob:Paddy Power_UK",
+   "ts": 1796049017,
+   "home_name": "Lillestrøm",
+   "away_name": "Hamarkameratene",
+   "league_id": 59
+  },
+  "5739554": {
+   "home": 3.7,
+   "draw": 4.1,
+   "away": 1.76,
+   "source": "fotmob:Bet365_UK affiliate",
+   "ts": 1796049018,
+   "home_name": "OB",
+   "away_name": "Nordsjælland",
+   "league_id": 46
+  },
+  "5904819": {
+   "home": 2.05,
+   "draw": 3.6,
+   "away": 3.1,
+   "source": "fotmob:Betfred_United Kingdom",
+   "ts": 1796049019,
+   "home_name": "Beşiktaş",
+   "away_name": "Galatasaray",
+   "league_id": 71
+  },
+  "5868567": {
+   "home": 1.5,
+   "draw": 3.95,
+   "away": 5.15,
+   "source": "fotmob:Betfred_United Kingdom",
+   "ts": 1796049019,
+   "home_name": "Real Oviedo",
+   "away_name": "Celta Fortuna",
+   "league_id": 140
+  },
+  "5967172": {
+   "home": 2.55,
+   "draw": 3.2,
+   "away": 2.65,
+   "source": "fotmob:Bet365_UK affiliate",
+   "ts": 1796049020,
+   "home_name": "Catanzaro",
+   "away_name": "Avellino",
+   "league_id": 86
+  },
+  "5749761": {
+   "home": 4.5,
+   "draw": 3.6,
+   "away": 1.75,
+   "source": "fotmob:Paddy Power_UK",
+   "ts": 1796049021,
+   "home_name": "Cagliari",
+   "away_name": "Milan",
+   "league_id": 55
+  },
+  "5868145": {
+   "home": 2.1,
+   "draw": 3.2,
+   "away": 3.8,
+   "source": "fotmob:Bet365_UK CPM",
+   "ts": 1796049021,
+   "home_name": "Espanyol",
+   "away_name": "Getafe",
+   "league_id": 87
+  },
+  "5887688": {
+   "home": 1.15,
+   "draw": 7.0,
+   "away": 13.0,
+   "source": "fotmob:Bet365_UK affiliate",
+   "ts": 1796049022,
+   "home_name": "Benfica",
+   "away_name": "Famalicão",
+   "league_id": 61
   }
  },
  "odds_check": {},
@@ -2546,12 +2586,12 @@
   "LOW_QUOTA_ACTION": "alert",
   "ODDS_RECHECK_MIN": 10
  },
- "live_count": 1,
+ "live_count": 15,
  "candidates_last": 0,
- "last_scan": "2026-11-30 05:34",
- "requests_last": 2,
- "last_write": "2026-11-30 05:34",
- "last_write_ts": 1796013285,
+ "last_scan": "2026-11-30 15:30",
+ "requests_last": 14,
+ "last_write": "2026-11-30 15:30",
+ "last_write_ts": 1796049022,
  "odds_api": {
   "remaining": "479",
   "used": "21",
